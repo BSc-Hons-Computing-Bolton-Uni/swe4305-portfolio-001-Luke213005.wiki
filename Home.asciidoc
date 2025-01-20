@@ -4,3 +4,8 @@ Every week, we will be learning about Object-Oriented Programming (OOP) will be 
 As this is an individual assessment, effective time management is crucial. By doing these activities, you will gain a better understanding of OOP and its practical applications.
 
 Learning Outcomes 
+Summarise the basic principles of object-oriented program design
+Construct logically and syntactically correct programs by utilising appropriate programming constructs, notations and conventions 
+Demonstrate systematic testing of programmed solutions to identify and correct syntax, semantic and logical errors
+Present effective use of modelling standards to represent system structure, behaviour and interaction
+
