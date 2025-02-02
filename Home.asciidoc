@@ -1,4 +1,4 @@
-Introduction -
+Introduction (OOP) -
 Every week, we will be learning about Object Oriented Programming (OOP) will be involved in a series of exercises, projects, research, and module reviews. It stresses the application of the principles of object-oriented programming, the need to follow a software development lifecycle, and the ability to present research findings on the OOP principles and design.
 
 As this is an individual assessment, effective time management is crucial. By doing these activities, you will gain a better understanding of OOP and its practical applications.
