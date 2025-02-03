@@ -3,3 +3,5 @@ Task 1 Output
 
 Task 2 Output
 ![Task 2 Output](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week1/Task%202%20output.png)
+
+Task 3 Output![Task 3 Output](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week1/Task%203%20output.png)
