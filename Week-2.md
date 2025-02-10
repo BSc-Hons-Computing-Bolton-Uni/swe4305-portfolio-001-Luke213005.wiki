@@ -13,5 +13,8 @@ Task 2 Output
 ![Task 2 Output](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week2/Task%202%20Output.png)
 
 TASK 3 - 
+Task 3 Code
+![Task 3 Code](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week2/Task%203%20SS.png)
+
 Task 3 Output
 ![Task 3 Output](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week2/Task%203%20Output.png)
