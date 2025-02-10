@@ -4,3 +4,7 @@ Task 1 Code
 
 Task 1 Output
 ![Task 1 Code](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week2/Task%201%20Output.png)
+
+TASK 2 -
+Task 2 Code
+![Task 2 Code](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week2/Task%202%20SS.png)
