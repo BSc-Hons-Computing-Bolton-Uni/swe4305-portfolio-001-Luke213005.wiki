@@ -1,1 +1,3 @@
-Task 1 Output![Task 1 Output](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week2/1%20-%20output%20.png)
+TASK 1
+Task 1 Code
+Task 1 Output
