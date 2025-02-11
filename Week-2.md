@@ -42,4 +42,4 @@ Task 6 Output
 
 TASK 7 -
 Task 7 Code
-![Task 7 Code](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week2/Task%207%20Code)
+![Task 7 Code](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week2/Task%207%20SS.png)
