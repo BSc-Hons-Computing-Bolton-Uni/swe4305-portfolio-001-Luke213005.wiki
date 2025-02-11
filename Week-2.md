@@ -50,3 +50,6 @@ Task 7 Output
 TASK 8 -
 Task 8 Code
 ![Task 8 Code](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week2/Task%208%20SS.png)
+
+Task 8 Output
+![Task 8 Output](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week2/Task%208%20Output.png)
