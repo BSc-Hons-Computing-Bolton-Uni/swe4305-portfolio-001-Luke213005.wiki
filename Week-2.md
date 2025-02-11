@@ -39,3 +39,7 @@ Task 6 Code
 
 Task 6 Output
 ![Task 6 Output](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week2/Task%206%20Output.png)
+
+TASK 7 -
+Task 7 Code
+![Task 7 Code](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week2/Task%207%20Code)
