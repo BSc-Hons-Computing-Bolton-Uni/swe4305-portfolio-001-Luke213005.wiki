@@ -28,3 +28,6 @@ Task 4 Main Code
 
 Task 4 Student Code 
 ![Student Code](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week3/Task%204%20Student%20Code.png)
+
+Task 4 Output
+![Output](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week3/Task%204%20Ouput.png)
