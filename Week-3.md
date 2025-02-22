@@ -1,4 +1,4 @@
-TASL 1 -
+TASK 1 -
 Task 1 Main Code
 ![Main Code](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week3/Task%201%20Main%20Code.png)
 
@@ -7,3 +7,7 @@ Task 1 Student Code
 
 Task 1 Output
 ![Output](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week3/Task%201%20output.png)
+
+TASK 2 -
+Task 2 Main Code
+![Main Code](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week3/Task%202%20Main%20Code.png)
