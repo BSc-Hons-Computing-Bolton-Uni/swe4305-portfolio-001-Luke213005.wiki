@@ -53,4 +53,4 @@ Task 6 Course Code Part 1
 ![Course Code](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week3/Task%206%20Course%20Code%20Part%201.png)
 
 Task 6 Course Code Part 2
-![Course Code](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week3/Task%206%20Course%20Code%20Part%201.png)
+![Course Code](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week3/Task%206%20Course%20Code%20Part%202.png)
