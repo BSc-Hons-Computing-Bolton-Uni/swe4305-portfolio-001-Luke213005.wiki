@@ -48,3 +48,6 @@ Task 5 Output
 TASK 6 -
 Task 6 Main Code
 ![Main Code](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week3/Task%206%20Main%20Code.png)
+
+Task Course Code Part 1
+![Course Code](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week3/Task%206%20Course%20Code%20Part%201.png)
