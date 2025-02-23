@@ -114,3 +114,6 @@ Task 12 Main Code
 
 Task 12 Student Code
 ![Student Code](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week3/Tasks%2012%20Student%20Code.png)
+
+Task 12 Course Code
+![Course Code](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week3/Tasks%2012%20Course%20Code.png)
