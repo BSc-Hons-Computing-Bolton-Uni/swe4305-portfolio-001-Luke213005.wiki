@@ -104,3 +104,6 @@ Task 11 Course Code
 
 Task 11 Output Part 1
 ![Output](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week3/Tasks%2011%20Output%20Part%201.png)
+
+Task 11 Output Part 2
+![Output](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week3/Tasks%2011%20Output%20Part%202.png)
