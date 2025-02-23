@@ -111,3 +111,6 @@ Task 11 and 12 Output Part 2
 TASK 12 -
 Task 12 Main Code
 ![Main Code](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week3/Tasks%2012%20Main%20Code.png)
+
+Task 12 Student Code
+![Student Code](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week3/Tasks%2012%20Student%20Code.png)
