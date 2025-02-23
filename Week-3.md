@@ -107,3 +107,7 @@ Task 11 and 12 Output Part 1
 
 Task 11 and 12 Output Part 2
 ![Output](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week3/Tasks%2011%20and%2012%20Output%20Part%202.png)
+
+TASK 12 -
+Task 12 Main Code
+![Main Code](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week3/Tasks%2012%20Main%20Code.png)
