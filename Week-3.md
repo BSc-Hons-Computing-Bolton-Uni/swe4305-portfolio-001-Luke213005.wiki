@@ -85,3 +85,6 @@ Task 9 and 10 Output
 TASK 10 -
 Task 10 Main Code
 ![Main Code](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week3/Tasks%2010%20Main%20Code.png)
+
+Task 10 Student Code Part 1
+![Student Code](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week3/Tasks%2010%20Student%20Code%20Part%201.png)
