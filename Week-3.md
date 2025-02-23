@@ -58,3 +58,7 @@ Task 7 Main Code
 
 Task 7 Course Code
 ![Course Code](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week3/Task%207%20Course%20Code.png)
+
+TASK 8
+Task 8 Main Code
+![Main Code](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week3/Task%208%20Main%20Code.png)
