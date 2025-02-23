@@ -95,3 +95,6 @@ Task 10 Student Code Part 2
 TASK 11 - 
 Task 11 Main Code
 ![Main Code](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week3/Tasks%2011%20Main%20Code.png)
+
+Task 11 Student Code
+![Student Code](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week3/Tasks%2011%20Student%20Code.png)
