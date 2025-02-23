@@ -65,3 +65,6 @@ Task 8 Main Code
 
 Task 8 Student Code
 ![Student Code](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week3/Task%208%20Student%20Code.png)
+
+Task 8 Output
+![Output](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week3/Task%208%20Output.png)
