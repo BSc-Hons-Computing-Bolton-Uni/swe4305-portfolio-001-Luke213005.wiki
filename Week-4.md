@@ -18,3 +18,7 @@ Task 3 - Course
 
 Task 3 - Output
 ![Output](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week4/Task%202%20Output.png)
+
+TASK 4 - 
+Task 4 Code - Student Part 1
+![Student Code](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week4/Task%204%20Code%20Part%201.png)
