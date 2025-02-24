@@ -8,3 +8,6 @@ Task 1 Output
 TASK 2
 Task 2 Code - Course
 ![Course Code](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week4/Task%202%20Code.png)
+
+Task 2 Output
+![Output](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week4/Task%202%20Output.png)
