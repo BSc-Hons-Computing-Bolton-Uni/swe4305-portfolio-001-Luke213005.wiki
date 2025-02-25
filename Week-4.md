@@ -53,3 +53,7 @@ Task 6 Student Code Part 2
 
 Task 6 Output
 ![Output](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week4/Task%206%20Output.png)
+
+TASK 7
+Task 7 Main Code
+![Main Code](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week4/Tasks%207%20Main%20Code.png)
