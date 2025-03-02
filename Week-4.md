@@ -83,3 +83,7 @@ Task 9 Grade Code
 
 Task 9 Output
 ![Output](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week4/Tasks%209%20Output.png)
+
+TASK 10 - 
+Task 10 ModuleMark Code
+![ModuleMark Code](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week4/Tasks%20EXT%2010%20ModuleMark%20Code.png)
