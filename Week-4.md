@@ -76,3 +76,7 @@ Task 8 Module Code Part 2
 
 Task 8 Output
 ![Output](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week4/Tasks%208%20Output.png)
+
+TASK 9 -
+Task 9 Grade Code
+![Grade Code](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week4/Tasks%209%20Grade%20Code.png)
