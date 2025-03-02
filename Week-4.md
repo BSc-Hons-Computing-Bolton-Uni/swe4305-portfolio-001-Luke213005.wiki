@@ -90,3 +90,6 @@ Task 10 ModuleMark Code
 
 Task 10 Output Part 1
 ![Output](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week4/Tasks%20EXT%2010%20Output%20Part%201.png)
+
+Task 10 Output Part 2
+![Output](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week4/Tasks%20EXT%2010%20Output%20Part%202.png)
