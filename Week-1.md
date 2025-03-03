@@ -45,24 +45,34 @@ Task 5 Code
 Task 5 Output![Task 5 Output](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week1/Task%205%20Output.png)
 
 TASK 6 -
+Design a program that allows a user to type in their age. The program should then work out which
+year they were born and output this to the screen.
 Task 6 Code
 ![Task 6 Code](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week1/Task%206%20SS.png)
 
 Task 6 Output![Task 6 Output](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week1/Task%206%20output.png)
 
 TASK 7 -
+Now modify your solution to question 6, and instead ask the user to type in their date of birth. The
+program should then calculate how many days old they are (from today's date). Consider how you
+will store the components of the users date of birth (DOB) - which consists of day, month and year.
 Task 7 Code
 ![Task 7 Code](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week1/Task%207%20SS.png)
 
 Task 7 Output![Task 7 Output](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week1/Task%207%20Output.png)
 
 TASK 8 -
+Write a program that will convert the number of feet entered to miles. Note: there are 5280 feet to
+1 mile.
 Task 8 Code
 ![Task 8 Code](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week1/Task%208%20SS.png)
 
 Task 8 Output![Task 8 Output](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week1/Task%208%20output.png)
 
 TASK 9 - 
+Write a program that will calculate how much interest will be paid on money invested in a savings
+account. The fixed interest rate is 1%. The user should enter the deposit amount and the program
+should display how much money the user will have after the interest is paid at the end of the year.
 Task 9 Code
 ![Task 9 Code](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week1/Task%209%20SS.png)
 
