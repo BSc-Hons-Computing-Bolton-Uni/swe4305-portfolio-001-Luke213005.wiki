@@ -93,3 +93,6 @@ Task 4 Stockdemo Code Part 3
 
 Task 4 Output Part 1
 ![Output](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week5/Task%204%20Output%20Part%201.png)
+
+Task 4 Output Part 2
+![Output](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week5/Task%204%20Output%20Part%202.png)
