@@ -1,6 +1,8 @@
 WEEK 1 (Input/Output)
 
-
+Within the Main.java file, add a line of code within the main method that will output the text "Hello
+World!" to the screen. Compile and execute the program to check that it works as required.
+Commit and push your changes to Main.java to your repository.
 TASK 1 -
 Task 1 Code
 ![Task 1 Code](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week1/Task%201%20SS.png)
