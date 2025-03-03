@@ -96,3 +96,7 @@ Task 4 Output Part 1
 
 Task 4 Output Part 2
 ![Output](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week5/Task%204%20Output%20Part%202.png)
+
+TASK 5 - 
+Next, in StockDemo, define a method called 'run' - this should call the other test methods defined
+in step 4.
