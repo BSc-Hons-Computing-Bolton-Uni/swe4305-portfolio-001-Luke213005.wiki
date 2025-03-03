@@ -20,5 +20,8 @@ TASK 2 -
 Task 2 Main Code
 ![Main Code](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week5/Task%202%20Main%20Code.png)
 
-Task 2 Products Code Part 1
+Task 2 Product Code Part 1
 ![Product Code](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week5/Task%202%20Product%20Code%20Part%201.png)
+
+Task 2 Product Code Part 2
+![Product Code](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week5/Task%202%20Product%20Code%20Part%202.png)
