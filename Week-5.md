@@ -47,3 +47,5 @@ of products. The StockList class should also define methods to add product objec
 collection and remove product objects from the collection. It should also contain a find method to
 search the collection for the product with the matching data.
 
+Task 3 Stocklift Code Part 1
+![Stocklift Code](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week5/Task%203%20Stocklist%20Code%20Part%201.png)
