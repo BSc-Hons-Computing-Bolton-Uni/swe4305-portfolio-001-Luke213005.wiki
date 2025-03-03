@@ -21,6 +21,8 @@ Task 2 Output
 ![Task 2 Output](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week1/Task%202%20output.png)
 
 TASK 3 - 
+Design a program that asks the user to enter values for the length and height of a rectangle and
+then outputs the perimeter and area of the rectangle to the screen.
 Task 3 Code
 ![Task 3 Code](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week1/Task%203%20SS.png)
 
