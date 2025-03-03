@@ -78,3 +78,6 @@ Task 4 Product Code
 
 Task 4 Stocklift Code Part 1
 ![Stocklift Code](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week5/Task%204%20Stocklift%20Code%20Part%201.png)
+
+Task 4 Stocklift Code Part 2
+![Stocklift Code](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week5/Task%204%20Stocklift%20Code%20Part%202.png)
