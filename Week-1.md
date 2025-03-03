@@ -29,6 +29,8 @@ Task 3 Code
 Task 3 Output![Task 3 Output](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week1/Task%203%20output.png)
 
 TASK 4 -
+Write a program that calculates and displays the average of two numbers entered. Check this
+program works for whole and decimal values.
 Task 4 Code
 ![Task 4 Code](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week1/Task%204%20SS.png)
 
