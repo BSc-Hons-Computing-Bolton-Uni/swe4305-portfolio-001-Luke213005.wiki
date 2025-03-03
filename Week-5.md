@@ -72,3 +72,6 @@ in StockList, remove them, print them, and search via an attribute.
 
 Task 4 Main Code
 ![Main Code](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week5/Task%204%20Main%20Code.png)
+
+Task 4 Product Code
+![Product Code](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week5/Task%204%20Product%20Code.png)
