@@ -8,7 +8,7 @@ Task 1 Product Code
 ![Product Code](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week5/Task%201%20Product%20Code.png)
 
 Task 1 Stocklift Code
-![Stocklift Code](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week5/Task%201%20Stocklift%20Code)
+![Stocklift Code](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week5/Task%201%20Stocklift%20Code.png)
 
 Task 1 Stockdemo Code
 ![stockdemo](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week5/Task%201%20Stockdemo%20Code.png)
