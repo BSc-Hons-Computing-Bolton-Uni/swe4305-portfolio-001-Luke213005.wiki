@@ -53,7 +53,7 @@ Task 6 Course Code
 ![Course Code](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week3/Task%206%20Course%20Code%20.png)
 
 Task 6 and 7 Output
-![Output](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week3/Task%206%20The%20THE%20Output.png)
+![Output](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week3/Task%206%20THE%20Output.png)
 
 TASK 7 
 Task 7 Main Code
