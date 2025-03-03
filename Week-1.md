@@ -11,6 +11,9 @@ Task 1 Output
 ![Task 1 Output](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week1/Task%201%20output.png)
 
 TASK 2 - 
+Now amend Main.java to enable the program to enter a user's name and store in a variable.
+Change the output of "Hello World!" so that the program outputs a personal greeting to the name
+entered (for example "Hello Simon!").
 Task 2 Code
 ![Task 2 Code](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week1/Task%202%20SS.png)
 
