@@ -1,6 +1,8 @@
 WEEK 5 (Consolidation)
 
 TASK 1 -
+Create classes for Product, StockList and StockDemo.
+
 Task 1 Main Code
 ![Main Code](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week5/Task%201%20Main%20Code.png)
 
@@ -17,6 +19,10 @@ Task 1 Output
 ![Output](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week5/Task%201%20Output.png)
 
 TASK 2 -
+The Product class should contain attributes for id, name and quantity. It should also contain a
+constructor, setter and getter methods for the attributes, in addition to the print method which will
+display the values for each product object.
+
 Task 2 Main Code
 ![Main Code](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week5/Task%202%20Main%20Code.png)
 
@@ -34,3 +40,10 @@ Task 2 Stocklift Code Part 2
 
 Task 2 Output
 ![Output](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week5/Task%202%20Output.png)
+
+TASK 3
+The StockList class should instantiate the ArrayList class (remember to import) to create a collection
+of products. The StockList class should also define methods to add product objects to the products
+collection and remove product objects from the collection. It should also contain a find method to
+search the collection for the product with the matching data.
+
