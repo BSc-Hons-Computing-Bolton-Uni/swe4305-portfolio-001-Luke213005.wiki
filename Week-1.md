@@ -37,6 +37,8 @@ Task 4 Code
 Task 4 Output ![Task 4 Output](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week1/Task%204%20output.png)
 
 TASK 5 - 
+Write a program that allows the user to enter two integer values. The program should then output
+the original order they were entered, then output the values in reverse order (swapped).
 Task 5 Code
 ![Task 5 Code](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week1/Task%205%20SS.png)
 
