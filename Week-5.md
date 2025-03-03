@@ -61,3 +61,13 @@ Task 3 Stockdemo Part 2
 
 Task 3 Output Part 1
 ![Output](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week5/Task%203%20Output%20Part%201.png)
+
+Task 3 Output Part 2
+![Output](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week5/Task%203%20Output%20Part%202.png)
+
+TASK 4
+Next, define a StockDemo class which will define 'test' methods. These test methods should define
+the code to create product objects (create three to start with). add them to the products ArrayList
+in StockList, remove them, print them, and search via an attribute.
+
+Task 4 -
