@@ -70,4 +70,5 @@ Next, define a StockDemo class which will define 'test' methods. These test meth
 the code to create product objects (create three to start with). add them to the products ArrayList
 in StockList, remove them, print them, and search via an attribute.
 
-Task 4 -
+Task 4 Main Code
+![Main Code](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week5/Task%204%20Main%20Code.png)
