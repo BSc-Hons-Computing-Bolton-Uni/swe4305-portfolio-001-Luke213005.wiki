@@ -52,3 +52,6 @@ Task 3 Stocklift Code Part 1
 
 Task 3 Stocklift Code Part 2
 ![Stocklift Code](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week5/Task%203%20Stocklist%20Code%20Part%202.png)
+
+Task 3 Stockdemo Part 1
+![stockdemo](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week5/Task%203%20Stockdemo%20Code%20Part%201.png)
