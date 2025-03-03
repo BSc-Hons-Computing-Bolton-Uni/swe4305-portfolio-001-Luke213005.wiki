@@ -87,3 +87,6 @@ Task 4 Stockdemo Code Part 1
 
 Task 4 Stockdemo Code Part 2
 ![stockdemo](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week5/Task%204%20Stockdemo%20Code%20Part%202.png)
+
+Task 4 Stockdemo Code Part 3
+![stockdemo](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week5/Task%204%20Stockdemo%20Code%20Part%203.png)
