@@ -112,3 +112,9 @@ Task 5 Stockdemo Part 3
 
 Task 5 Output
 ![Output](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week5/Task%205%20Output.png)
+
+TASK 6 - 
+Then finally in main, instantiate the StockDemo class and call the run method to initiate the
+program.
+
+Task 6 Main Code
