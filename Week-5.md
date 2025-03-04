@@ -100,3 +100,6 @@ Task 4 Output Part 2
 TASK 5 - 
 Next, in StockDemo, define a method called 'run' - this should call the other test methods defined
 in step 4.
+
+Task 5 Stockdemo Code Part 1
+![stockdemo](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/Week5/Task%205%20Stockdemo%20Part%201.png)
