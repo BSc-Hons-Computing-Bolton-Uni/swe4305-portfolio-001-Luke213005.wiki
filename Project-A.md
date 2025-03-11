@@ -1,6 +1,6 @@
 ## Black Box Testing Table
 
-The following table represents **Black Box Testing** scenarios for the **Playlist Application**.
+The following table represents Black Box Testing scenarios for the **Playlist Application**.
 
 | **Test Case ID** | **Test Scenario** | **Test Steps** | **Input Data** | **Expected Output** | **Comments** |
 |------------------|------------------|---------------|--------------|----------------|-------------|
