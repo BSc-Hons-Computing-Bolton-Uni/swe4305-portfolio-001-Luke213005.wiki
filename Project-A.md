@@ -5,9 +5,9 @@ The following table represents **Black Box Testing** scenarios for the **Playlis
 
 | **Test Case ID** | **Test Scenario** | **Test Steps** | **Input Data** | **Expected Output** |
 |------------------|------------------|---------------|--------------|----------------|
-| **BB01** | Add a new song | 1. Run the program 2. Select option **1** (Add Song) 3. Enter song details | Title: `"Sunflower"` Artist: `"Post Malone"` Play Count: `50000000` | `"Song added successfully!"` |
-| **BB02** | Add a duplicate song | 1. Run the program 2. Select option **1** (Add Song) 3. Enter the same song details twice | Title: `"Sunflower"` Artist: `"Post Malone"` Play Count: `50000000` | `"Song already exists!"` (if duplicates are not allowed) or song added (if allowed) |
-| **BB03** | Remove an existing song | 1. Run the program 2. Select option **2** (Remove Song) 3. Enter song title | Title: `"Shape of You"` | `"Song removed successfully!"` |
+| **BB01** | Add a new song | 1. Run the program 2. Select option **1** (Add Song) 3. Enter song details | Title: `"Popular Monster"` Artist: `"Falling In Reverse"` Play Count: `418000000` | `"Song added successfully!"` |
+| **BB02** | Add a duplicate song | 1. Run the program 2. Select option **1** (Add Song) 3. Enter the same song details twice | Title: `"Popular Monster"` Artist: `"Falling In Reverse"` Play Count: `418000000` | `"Song already exists!"` (if duplicates are not allowed) or song added (if allowed) |
+| **BB03** | Remove an existing song | 1. Run the program 2. Select option **2** (Remove Song) 3. Enter song title | Title: `"Circles"` | `"Song removed successfully!"` |
 | **BB04** | Remove a non-existent song | 1. Run the program 2. Select option **2** (Remove Song) 3. Enter a title that does not exist | Title: `"Random Song"` | `"Song not found. No changes made."` |
 | **BB05** | Print all songs when playlist is empty | 1. Run the program 2. Select option **3** (Print All Songs) | None | `"No songs in the playlist."` |
 | **BB06** | Print all songs when songs exist | 1. Run the program 2. Select option **3** (Print All Songs) | Songs already added | Displays a list of all stored songs |
