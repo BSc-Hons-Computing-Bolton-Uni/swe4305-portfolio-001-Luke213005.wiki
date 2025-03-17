@@ -4,7 +4,7 @@ The following table represents Black Box Testing scenarios for the Playlist Appl
 
 | Test Case ID | Test Scenario | Test Steps | Input Data | Expected Output | Comments |
 |------------------|------------------|---------------|--------------|----------------|-------------|
-| 01 | Add a new song | 1. Run the program 2. Select option 1 (Add Song) 3. Enter song details | Title: `"Iridescent"` Artist: `"Linkin Park"` Play Count: `132000000` | `"Song added successfully!"` | Tests if a song is successfully added to the playlist |
+| 01 | Add a new song | 1. Run the program 2. Select option 1 (Add Song) 3. Enter song details | Title: `"Ignite"` Artist: `"Alan Walker"` Play Count: `371000000` | `"Song added successfully!"` | Tests if a song is successfully added to the playlist |
 | 02 | Add a duplicate song | 1. Run the program 2. Select option 1 (Add Song) 3. Enter the same song details twice | Title: `"Iridescent"` Artist: `"Linkin Park"` Play Count: `132000000` | `"Song already exists!"` (if duplicates are not allowed) or song added (if allowed) | Checks how the system handles duplicate entries |
 | 03 | Remove an existing song | 1. Run the program 2. Select option 2 (Remove Song) 3. Enter song title | Title: `"Circles"` | `"Song removed successfully!"` | Ensures that an existing song can be removed properly |
 | 04 | Remove a non-existent song | 1. Run the program 2. Select option 2 (Remove Song) 3. Enter a title that does not exist | Title: `"Random Song"` | `"Song not found. No changes made."` | Checks if the system correctly handles removal of non-existent songs |
