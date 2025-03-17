@@ -20,3 +20,4 @@ Test 1 - Add a new song
 ![Test 1 Output](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/ProjectA/Test%201%20Output.png)
 
 Test 2 - Add a duplicate song
+![Test 2 Output](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/ProjectA/Test%202%20Output.png)
