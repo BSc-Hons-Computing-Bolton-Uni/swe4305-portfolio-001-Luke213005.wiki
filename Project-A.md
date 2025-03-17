@@ -14,3 +14,6 @@ The following table represents Black Box Testing scenarios for the Playlist Appl
 | 08 | Print songs above a high play count threshold (no results) | 1. Run the program 2. Select option 4 (Print Songs Above Play Count) 3. Enter threshold | Play Count: `999999999` | `"No songs found with play count greater than 999999999"` | Tests system behavior when no songs meet the filter criteria |
 | 09 | Invalid input for play count | 1. Run the program 2. Select option 4 (Print Songs Above Play Count) 3. Enter non-numeric input | Play Count: `"abc"` | `"Invalid input! Please enter a number."` | Verifies that the program handles invalid input gracefully |
 | 10 | Exit the application | 1. Run the program 2. Select option 5 (Exit) | None | `"Goodbye!"` (Program terminates) | Confirms that the application exits correctly when prompted |
+
+
+Test 1 - 
