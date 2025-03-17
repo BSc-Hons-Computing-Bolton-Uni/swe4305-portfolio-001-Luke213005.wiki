@@ -16,4 +16,4 @@ The following table represents Black Box Testing scenarios for the Playlist Appl
 | 10 | Exit the application | 1. Run the program 2. Select option 5 (Exit) | None | `"Goodbye!"` (Program terminates) | Confirms that the application exits correctly when prompted |
 
 
-Test 1 - 
+Test 1 - Add a new song 
