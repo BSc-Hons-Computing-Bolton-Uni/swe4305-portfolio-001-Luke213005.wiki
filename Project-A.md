@@ -23,6 +23,7 @@ Test 2 - Add a duplicate song
 ![Test 2 Output](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/ProjectA/Test%202%20Output.png)
 
 ## Unit Testing
-## Use-Case Diagram and Use-Case
+## Use-Case Diagram and Use-Case Descriptor 
+![Use-Case Diagram](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/ProjectA/UML%20Case%20Diagram.png)
 ## Class Diagram
 ## Video
