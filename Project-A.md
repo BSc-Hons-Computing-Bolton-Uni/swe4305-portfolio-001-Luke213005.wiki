@@ -46,6 +46,9 @@ Test 9 - Remove A Song and then add it back
 Test 9 - Part 2
 ![Test 9 Output](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/ProjectA/Test%209%20Output%20Part%202.png)
 
+Test 10 - Exit the application
+![Test 10 Output](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/ProjectA/Test%2010%20Output.png)
+
 ## Unit Testing
 
 ## Use-Case Diagram and Use-Case Descriptor 
