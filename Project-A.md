@@ -31,6 +31,9 @@ Test 4 - Remove a non-existing song
 Test 5 - Print all songs when playlist is empty
 ![Test 5 Output](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/ProjectA/Tests%205%20Output.png)
 
+Test 6 - 
+![Test 6 Output](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/ProjectA/Test%206%20Output.png)
+
 ## Unit Testing
 
 ## Use-Case Diagram and Use-Case Descriptor 
