@@ -37,6 +37,9 @@ Test 6 - Print all songs when songs exist
 Test 7 -  Print songs above a play count threshold (with valid results)
 ![Test 7 Output](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/ProjectA/Test%207%20Output.png)
 
+Test 8 - Print songs above a high play count threshold (no results) 
+![Test 8 Output](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/ProjectA/Test%208%20Output.png)
+
 ## Unit Testing
 
 ## Use-Case Diagram and Use-Case Descriptor 
