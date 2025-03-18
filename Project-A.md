@@ -31,4 +31,7 @@ Test 2 - Add a duplicate song
 Code
 ![Code](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/ProjectA/UML%20Class%20Diagram%20-%20Code.png)
 
+Class Diagram
+![UML Class Diagram](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/ProjectA/UML%20Class%20Diagram.png)
+
 ## Video
