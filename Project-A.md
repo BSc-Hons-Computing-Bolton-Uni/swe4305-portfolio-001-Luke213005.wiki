@@ -15,7 +15,7 @@ The following table represents Black Box Testing scenarios for the Playlist Appl
 | 09 | Invalid input for play count | 1. Run the program 2. Select option 4 (Print Songs Above Play Count) 3. Enter non-numeric input | Play Count: `"abc"` | `"Invalid input! Please enter a number."` | Verifies that the program handles invalid input gracefully |
 | 10 | Exit the application | 1. Run the program 2. Select option 5 (Exit) | None | `"Goodbye!"` (Program terminates) | Confirms that the application exits correctly when prompted |
 
-
+## Testing - Black Box Tests
 Test 1 - Add a new song 
 ![Test 1 Output](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/ProjectA/Test%201%20Output.png)
 
@@ -23,3 +23,6 @@ Test 2 - Add a duplicate song
 ![Test 2 Output](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/ProjectA/Test%202%20Output.png)
 
 ## Unit Testing
+## Use-Case Diagram and Use-Case
+## Class Diagram
+## Video
