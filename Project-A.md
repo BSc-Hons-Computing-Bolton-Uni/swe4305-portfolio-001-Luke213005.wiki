@@ -40,6 +40,12 @@ Test 7 -  Print songs above a play count threshold (with valid results)
 Test 8 - Print songs above a high play count threshold (no results) 
 ![Test 8 Output](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/ProjectA/Test%208%20Output.png)
 
+Test 9 - Remove A Song and then add it back
+![Test 9 Output](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/ProjectA/Test%209%20Output%20Part%201.png)
+
+Test 9 - Part 2
+
+
 ## Unit Testing
 
 ## Use-Case Diagram and Use-Case Descriptor 
