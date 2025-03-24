@@ -65,7 +65,7 @@ Test 3 - #testRemoveSong
 
 Test 4 - #testRemoveNonExistentSong
 ![TestRemoveNonExistentSong.png](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/ProjectA/TestRemoveNonExistentSong.png)
-
+![TestRemoveNonExistentSong Output.png](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/ProjectA/TestRemoveNonExistentSong%20Output.png)
 
 
 Test 5 - #testPrintSongsAbovePlayCount
