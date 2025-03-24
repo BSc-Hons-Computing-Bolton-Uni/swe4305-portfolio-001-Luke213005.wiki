@@ -53,6 +53,7 @@ Test 10 - Exit the application
 PlaylistTest Class
 Test 1 - #testAddSong
 ![TestAddSong.png](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/ProjectA/TestAddSong.png)
+![TestAddSongOutput.png](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/ProjectA/TestAddSong%20output.png)
 
 Test 2 - #testPrintAllSongs
 Test 3 - #testRemoveSong
