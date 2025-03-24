@@ -50,6 +50,20 @@ Test 10 - Exit the application
 ![Test 10 Output](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/ProjectA/Test%2010%20Output.png)
 
 ## Unit Testing
+PlaylistTest Class
+Test 1 - #testAddSong
+
+Test 2 - #testPrintAllSongs
+Test 3 - #testRemoveSong
+Test 4 - #testRemoveNonExistentSong
+Test 5 - #testPrintSongsAbovePlayCount
+
+SongTest Class
+
+
+
+
+
 
 ## Use-Case Diagram and Use-Case Descriptor 
 ![Use-Case Diagram](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/ProjectA/UML%20Case%20Diagram.png)
