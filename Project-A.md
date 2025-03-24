@@ -70,6 +70,7 @@ Test 4 - #testRemoveNonExistentSong
 
 Test 5 - #testPrintSongsAbovePlayCount
 ![TestPrintSongsAbovePlayCount.png](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/ProjectA/TestPrintSongsAbovePlayCount.png)
+![TestPrintSongsAbovePlayCount Output.png](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/ProjectA/TestPrintSongsAbovePlayCount%20Output.png)
 
 SongTest Class
 
