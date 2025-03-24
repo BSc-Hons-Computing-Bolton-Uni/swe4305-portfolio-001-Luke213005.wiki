@@ -57,6 +57,7 @@ Test 1 - #testAddSong
 
 Test 2 - #testPrintAllSongs
 ![TestPrintAllSong.png](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/ProjectA/TestPrintAllSong.png)
+![TestAddSongOutput.png](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/ProjectA/TestPrintAllSongs%20Output.png)
 
 Test 3 - #testRemoveSong
 Test 4 - #testRemoveNonExistentSong
