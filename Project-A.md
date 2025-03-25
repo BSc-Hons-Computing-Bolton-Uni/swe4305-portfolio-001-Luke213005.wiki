@@ -73,12 +73,12 @@ Test 5 - #testPrintSongsAbovePlayCount
 ![TestPrintSongsAbovePlayCount Output.png](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/ProjectA/TestPrintSongsAbovePlayCount%20Output.png)
 
 SongTest 
-#testSongCreation
+Test 6 - #TestToString
 ![TestToString.png](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/ProjectA/TestToString.png)
 ![TestAddSongOutput.png](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/ProjectA/TestToString%20Ouput.png)
 
+Test 7 - #TestSongCreation
 
-#testToString
 
 
 
