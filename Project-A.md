@@ -79,7 +79,7 @@ Test 6 - #TestToString
 
 Test 7 - #TestSongCreation
 ![TestSongCreation.png](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/ProjectA/TestSongCreation.png)
-
+![TestSongCreation Output.png](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/ProjectA/TestSongCreation%20Output.png)
 
 
 
