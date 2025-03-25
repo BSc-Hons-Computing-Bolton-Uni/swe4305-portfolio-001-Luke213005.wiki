@@ -50,7 +50,7 @@ Test 10 - Exit the application
 ![Test 10 Output](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/ProjectA/Test%2010%20Output.png)
 
 ## Unit Testing
-PlaylistTest Class
+PlaylistTest 
 Test 1 - #testAddSong
 ![TestAddSong.png](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/ProjectA/TestAddSong.png)
 ![TestAddSongOutput.png](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/ProjectA/TestAddSong%20output.png)
@@ -72,8 +72,11 @@ Test 5 - #testPrintSongsAbovePlayCount
 ![TestPrintSongsAbovePlayCount.png](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/ProjectA/TestPrintSongsAbovePlayCount.png)
 ![TestPrintSongsAbovePlayCount Output.png](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/ProjectA/TestPrintSongsAbovePlayCount%20Output.png)
 
-SongTest Class
+SongTest 
+#testSongCreation
 
+
+#testToString
 
 
 
