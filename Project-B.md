@@ -15,6 +15,9 @@ Student Performance Management System -
 | 10         | View transcript for non-existent student | 1. Select 'View Transcript' option<br>2. Enter invalid Student ID                         | Student ID: ZZZ                     | "Student not found."                               | Verifies system handles missing student records gracefully. |
 | 11         | Exit the system                   | 1. Select 'Exit' option                                                                     | None                                | Application exits gracefully with "Exiting..." message | Ensures application closes cleanly without errors. |
 
+Test 1
+![Test 1](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/ProjectB/test%201%20.png)
+
 # Unit Testing
 
 # Use Case Diagram
