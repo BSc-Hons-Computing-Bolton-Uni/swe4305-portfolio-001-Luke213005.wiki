@@ -13,3 +13,6 @@
 | TC09         | View student transcript (exists)  | 1. Select 'View Transcript' option<br>2. Enter valid Student ID                             | Student ID: S001                    | Transcript showing enrolled modules, marks, grades | Checks if the correct transcript is generated. |
 | TC10         | View transcript for non-existent student | 1. Select 'View Transcript' option<br>2. Enter invalid Student ID                         | Student ID: ZZZ                     | "Student not found."                               | Verifies system handles missing student records gracefully. |
 | TC11         | Exit the system                   | 1. Select 'Exit' option                                                                     | None                                | Application exits gracefully with "Exiting..." message | Ensures application closes cleanly without errors. |
+
+# Use Case Diagram
+![UML Class Diagram - Student Performance Management System](https://github.com/user-attachments/assets/759fa208-2ed8-40f7-be10-31ba8944ffc4)
