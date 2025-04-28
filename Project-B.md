@@ -18,6 +18,9 @@ Student Performance Management System -
 Test 1
 ![Test 1](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/ProjectB/test%201%20.png)
 
+Test 2
+![Test 2](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/ProjectB/Test%202%20Output.png)
+
 # Unit Testing
 
 # Use Case Diagram
