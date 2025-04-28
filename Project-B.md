@@ -16,8 +16,7 @@ Student Performance Management System -
 | 11         | Exit the system                   | 1. Select 'Exit' option                                                                     | None                                | Application exits gracefully with "Exiting..." message | Ensures application closes cleanly without errors. |
 
 Test 1
-![Test 1](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/ProjectB/test%201%20.png)
-
+![Test 1](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/ProjectB/Test%201%20Output%20.png)
 Test 2
 ![Test 2](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/ProjectB/Test%202%20Output.png)
 
