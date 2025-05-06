@@ -33,6 +33,8 @@ Test 5
 Test 6
 ![Test 6](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/ProjectB/Test%206%20Output.png)
 
+Test 7 
+![Test 7](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/ProjectB/Test%207%20Output.png)
 
 # Unit Testing
 
