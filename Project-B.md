@@ -15,37 +15,37 @@ Student Performance Management System -
 | 10         | View transcript for non-existent student | 1. Select 'View Transcript' option<br>2. Enter invalid Student ID                         | Student ID: ZZZ                     | "Student not found."                               | Verifies system handles missing student records gracefully. |
 | 11         | Exit the system                   | 1. Select 'Exit' option                                                                     | None                                | Application exits gracefully with "Exiting..." message | Ensures application closes cleanly without errors. |
 
-Test 1
+Test 1 - Add valid student 
 ![Test 1](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/ProjectB/Test%201%20Output%20.png)
 
-Test 2
+Test 2 - Add student with empty name 
 ![Test 2](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/ProjectB/Test%202%20Output.png)
 
-Test 3
+Test 3 -  Display all modules
 ![Test 3](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/ProjectB/Test%203%20Output.png)
 
-Test 4
+Test 4 - Enroll student into module 
 ![Test 4](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/ProjectB/Test%204%20Output.png)
 
-Test 5 
+Test 5 - Enroll with invalid student ID
 ![Test 5](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/ProjectB/Test%205%20Output.png)
 
-Test 6
+Test 6 - Enroll in non-existent module
 ![Test 6](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/ProjectB/Test%206%20Output.png)
 
-Test 7 
+Test 7 -  Input valid mark for student
 ![Test 7](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/ProjectB/Test%207%20Output.png)
 
-Test 8
+Test 8 - Input invalid mark (over 100)
 ![Test 8](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/ProjectB/Test%208%20Output.png)
 
-Test 9 
+Test 9 - View student transcript (exists)
 ![Test 9](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/ProjectB/Test%209%20Output.png)
 
-Test 10
+Test 10 -  View transcript for non-existent student 
 ![Test 10](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/ProjectB/Test%2010%20Ouput.png)
 
-Test 11
+Test 11 - Exit the system 
 ![Test 11](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/ProjectB/Test%2011%20Output.png)
 
 # Unit Testing
