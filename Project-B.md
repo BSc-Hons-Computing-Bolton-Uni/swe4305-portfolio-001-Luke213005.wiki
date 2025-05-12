@@ -50,13 +50,17 @@ Test 11 - Exit the system
 
 # Unit Testing
 Module Test - getModuleCode - getModuleName - isCore - testToString
+
 Module Test Code 
 ![Module Code](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/ProjectB/Unit%20Testing%20Module%20Code.png)
 
 Module Test Output
 ![Module Code Output](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/ProjectB/Unit%20Testing%20Module%20Test.png)
 
+
 Module Manager Test
+Module Manager Test Code
+![Module Manager Code ](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/ProjectB/Unit%20Testing%20Module%20Manager%20Code.png)
 
 Student Test
 
