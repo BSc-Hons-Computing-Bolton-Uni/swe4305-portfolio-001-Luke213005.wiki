@@ -49,7 +49,12 @@ Test 11 - Exit the system
 ![Test 11](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/ProjectB/Test%2011%20Output.png)
 
 # Unit Testing
-
+Module Test - getModuleCode - getModuleName - isCore - testToString
+Module Test Code 
+Module Test Output
+Module Manager Test
+Student Test
+Student Manager Test
 
 # Use Case Diagram
 # UML Class Diamgram
