@@ -80,6 +80,7 @@ What Is Tested
 Student Manager Test
 
 Student Manager Code
+![Student Manager Code](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/ProjectB/Unit%20Testing%20Student%20Manager%20Code.png)
 
 Student Manager Output
 
