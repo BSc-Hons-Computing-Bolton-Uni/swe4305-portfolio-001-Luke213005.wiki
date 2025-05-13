@@ -68,10 +68,13 @@ Module Manager Test Output
 ![Module Manager Output](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/ProjectB/Unit%20Testing%20Module%20Manager%20Test.png)
 
 What Is Tested
-Student Test
+Student Test - addModule - setMark - getMarks - getGrade - displayTranscript
 
 Student Test Code
 ![Student Code](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/ProjectB/Unit%20Testing%20Student%20Code.png)
+
+Student Test Output
+![Student Output](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/ProjectB/Unit%20Testing%20Student%20Output.png)
 
 Student Manager Test
 
