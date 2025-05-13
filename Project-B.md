@@ -76,7 +76,13 @@ Student Test Code
 Student Test Output
 ![Student Output](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/ProjectB/Unit%20Testing%20Student%20Output.png)
 
+What Is Tested
 Student Manager Test
+
+Student Manager Code
+
+Student Manager Output
+
 
 # Use Case Diagram
 ![Use-Case Diagram](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/ProjectB/Use%20Case%20Diagram.png)
