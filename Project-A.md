@@ -94,5 +94,5 @@ Code
 Class Diagram
 ![UML Class Diagram](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/ProjectA/UML%20Class%20Diagram.png)
 
-## Video
+## Video - Project A - Music App
 https://youtu.be/9UWDObQxDRw
