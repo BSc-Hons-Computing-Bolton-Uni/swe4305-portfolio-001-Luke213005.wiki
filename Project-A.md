@@ -95,4 +95,4 @@ Class Diagram
 ![UML Class Diagram](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/ProjectA/UML%20Class%20Diagram.png)
 
 ## Video
-![Project A Video](https://www.youtube.com/watch?v=9UWDObQxDRw)
+https://youtu.be/9UWDObQxDRw
