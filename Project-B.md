@@ -91,3 +91,5 @@ Student Manager Output
 
 # UML Class Diagram
 ![UML Class Diagram](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-Luke213005/blob/main/Logbook/ProjectB/UML%20Class%20Diagram%20-%20Student%20Performance%20Management%20System.png)
+
+# Video - Project B
